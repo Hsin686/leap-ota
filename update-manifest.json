@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 133,
-  "latestVersionName": "3.7.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/qPZBZh9KmJ",
-  "sha256": "870b3ad790ab6130d7a56a279f8766080c1aa6b5087de962fffd8c5debbbd69c",
-  "releaseNotes": "v3.7.7（更新方式终于是固定地址了）：\n· 更新清单搬到固定地址，以后发版只改这份文件，App 不用再动、你也不用再粘链接；\n· 主地址（GitHub 原始文件）连不上会自动切备用地址（jsDelivr 加速），两路都挂才会提示失败；\n· 安装包下完仍强制校验 sha256，不一致直接删包；\n· 含 v3.7.6 的修复：「本周能耗构成」在部分机型报“请求参数含非法字符”，现在会按多种时间写法自动重试，哪种被服务端接受就用哪种。"
+  "latestVersionCode": 134,
+  "latestVersionName": "3.7.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/Z6HkhkOXbW",
+  "sha256": "0bc0f84e037a40e675ca5eda1b2e89f51ad05833a3c3381733c00ee2ba817918",
+  "releaseNotes": "v3.7.8（更新检查更快了）：\n· 检查更新优先走国内 CDN 地址，实测比原来快很多；请求带时间戳强制回源，发了新版马上就能查到，不会被缓存拖后腿；\n· 主地址不通自动切 GitHub 原始地址兜底，两路都挂才提示失败；\n· 安装包下完仍强制校验 sha256，不一致直接删包；\n· 含 v3.7.6 的修复：「本周能耗构成」在部分机型报“请求参数含非法字符”，现在会按多种时间写法自动重试。"
 }
