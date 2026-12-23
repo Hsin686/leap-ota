@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 132,
-  "latestVersionName": "3.7.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/ZcXdiFmzVr",
-  "sha256": "cfefea9dea0496b6256f1051f96acf8190aeee400a8cefc918b5dcd2cdb6b382",
-  "releaseNotes": "v3.7.6（修华为机型能耗构成报错）：\n· 修好了「本周能耗构成」在部分机型上提示“请求参数含非法字符”的问题：这个接口对时间参数格式挑食，现在会按「秒 → 毫秒 → 日期时间 → 日期 → 官方 startTime+时区」依次自动尝试，哪种被服务端接受就用哪种；\n· 没数据或登录过期会立即停止尝试，不会白白多打几次请求；\n· 全部写法都失败时，错误里会带出每种写法的返回，方便定位。"
+  "latestVersionCode": 133,
+  "latestVersionName": "3.7.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/qPZBZh9KmJ",
+  "sha256": "870b3ad790ab6130d7a56a279f8766080c1aa6b5087de962fffd8c5debbbd69c",
+  "releaseNotes": "v3.7.7（更新方式终于是固定地址了）：\n· 更新清单搬到固定地址，以后发版只改这份文件，App 不用再动、你也不用再粘链接；\n· 主地址（GitHub 原始文件）连不上会自动切备用地址（jsDelivr 加速），两路都挂才会提示失败；\n· 安装包下完仍强制校验 sha256，不一致直接删包；\n· 含 v3.7.6 的修复：「本周能耗构成」在部分机型报“请求参数含非法字符”，现在会按多种时间写法自动重试，哪种被服务端接受就用哪种。"
 }
