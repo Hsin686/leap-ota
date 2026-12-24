@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 139,
-  "latestVersionName": "3.8.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/rkKUAicsMW",
-  "sha256": "7abe44e9bd59bab8ef01870281572b11befcc86240bf0c0612e584684e02f92e",
-  "releaseNotes": "v3.8.3（新增尾门按钮）：\n· 桌面小组件新增「尾门」按钮图标：车尾箱 + 掀起的尾门，与锁车/解锁同一套线性风格，浅色与夜间主题各一套；\n· 桌面上长按小组件 → 配置，可把 4 个按钮里的任意一个换成「尾门」；\n· 点尾门按钮唤起 App 并弹确认框（开后备箱属危险动作，保留二次确认与操作密码）；\n· 检查更新改为多源并行：任一清单源滞后（如 jsDelivr 分支缓存）都不再挡住更新，总是取到最新的那份；\n· 含 3.8.2 的「明细里程」窗口与「累计能耗」官方口径修正。"
+  "latestVersionCode": 140,
+  "latestVersionName": "3.8.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/VeVsZZUh89",
+  "sha256": "72c3b1d4668a47726da7105355a27af9366cd33954066d4133d1bd013d533c34",
+  "releaseNotes": "v3.8.4（登录不再频繁过期）：\n· 接入官方账号 token 免密续期接口：旧 token（约 6 小时）到期前自动用 refreshToken 换新，不再弹短信重登；\n· 续期时机：剩余不足 1 小时、回到前台、以及任意接口发现快过期时都会静默续一次；\n· 续期成功仍保留原 refreshToken（服务端不轮换），可长期保持登录，只有 refreshToken 本身失效才需要短信验证；\n· 后台采样（行程/驻车）同步走续期，不会再因为 6 小时到期中断记录；\n· 包含 v3.8.3 的小组件「尾门」按钮与多源并行检查更新。"
 }
