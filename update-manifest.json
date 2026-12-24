@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 140,
-  "latestVersionName": "3.8.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/VeVsZZUh89",
-  "sha256": "72c3b1d4668a47726da7105355a27af9366cd33954066d4133d1bd013d533c34",
-  "releaseNotes": "v3.8.4\n\n· 登录会自动续期，不用再隔几小时输一次验证码\n· 桌面小组件新增「尾门」按钮，长按小组件→配置就能换\n· 检查更新更稳，不会再错过新版本"
+  "latestVersionCode": 141,
+  "latestVersionName": "3.8.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/VX9G2OaSzS",
+  "sha256": "c8bb77b02d5f3ca18dcdf2f03c6897e7c6ab0fba7849421a7dc24d1d9df9acf6",
+  "releaseNotes": "v3.8.5\n\n· 版本号下面直接点「检查更新」就行，不用再填地址\n· 更新地址已经内置，检查更新更省事"
 }
