@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 165,
-  "latestVersionName": "3.8.29",
-  "apkUrl": "https://aka.doubaocdn.com/s/jNyklGE2eQ",
-  "sha256": "d98e8cbf1122815f1858974bd03f9d00f25cda3c3413f2850ff556617c771023",
-  "releaseNotes": "1. 充电页新增「本次充电目标」，可直接设充到多少，设了预约充电会一起同步到车端\n2. 健康充电、电池预热点一下立即变化，不用再等\n3. 预计完成时间改成按目标电量计算（如「预计充到 90%」）"
+  "latestVersionCode": 166,
+  "latestVersionName": "3.8.30",
+  "apkUrl": "https://aka.doubaocdn.com/s/MOkvgpvWlC",
+  "sha256": "0efd5f2d5adfdd27521413eaa5fb4690ece429bb3a79b722ec0cd95cb70e4744",
+  "releaseNotes": "1. 充电账单里的储值卡抵扣会计入花费，那本来就是自己充的钱\n2. 已核对过的充电记录可以补录储值卡，不用重新扫账单\n3. 累计电费会标出其中含多少储值卡，并修正了优惠和储值卡混算的问题"
 }
