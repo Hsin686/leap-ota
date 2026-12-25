@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 176,
-  "latestVersionName": "v3.9.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/wQhj2m1nl4",
-  "sha256": "ef37c7ceb4dd612b7e44b20293d064944424358fc89414f57eb2b6a3d4e03629",
+  "latestVersionCode": 178,
+  "latestVersionName": "v3.9.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/pChoIemwpE",
+  "sha256": "1728be50d207f3c69ad4b9bcdac532e1e5627e1fca27d71f8dea1e24c04f03f1",
   "releaseNotes": [
-    "四个页面全新界面，浅色和深空两套皮肤可切换",
-    "充电页预约状态、功率显示更清楚，签到进度恢复绿色",
-    "「我的」页改为账号与偏好中心，绿色按钮收敛"
+    "备车参数标签始终一行，副标题不再被裁",
+    "充电功率未插枪时显示「待机数据」",
+    "底栏不再透出内容，最后一个卡片完整可见"
   ]
 }
