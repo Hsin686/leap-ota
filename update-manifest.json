@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 149,
-  "latestVersionName": "3.8.13",
-  "apkUrl": "https://aka.doubaocdn.com/s/KVU450WnEW",
-  "sha256": "7d29a831900714c4bc3943764daad67d91c82be955b1483ed29acde3bcc5076f",
-  "releaseNotes": "· 配置百度文字识别时，页面里直接给出获取 Key 的步骤和跳转按钮\n· 账单识别、粘贴导入、识别结果和记录详情的说明文字都改得更直白\n· 没配 Key 时也提示清楚：粘贴文字同样能导入"
+  "latestVersionCode": 150,
+  "latestVersionName": "3.8.14",
+  "apkUrl": "https://aka.doubaocdn.com/s/lG2XLv4s8U",
+  "sha256": "10b30c1e6ea88025f517c116d4e5cb7e069f43ef33407f72dc7c15b63ad637e9",
+  "releaseNotes": "· 配置百度文字识别时，页面里直接给出获取 Key 的 5 步，可一键打开控制台和应用列表\n· 获取步骤平时收起，点「展开」才显示，页面更清爽\n· 账单识别、粘贴导入、识别结果和记录详情的说明文字改得更直白"
 }
