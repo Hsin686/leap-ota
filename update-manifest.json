@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 151,
-  "latestVersionName": "3.8.15",
-  "apkUrl": "https://aka.doubaocdn.com/s/TLlOHSCbaq",
-  "sha256": "f0990c1f0615e75d478498d048f9c5b1411cd3268849d5238b56f4c64732114e",
-  "releaseNotes": "· 充电账单不会再认错记录：时间或电量对不上就按新的一条记，不再硬挂到别的充电上\n· 能认出账单上的起止电量（如 24%→95%、52%-95%），没写日期的单可以自己补开始时间\n· 识别结果页可展开「看识别原文」，识别偏了能直接看出是哪行读错"
+  "latestVersionCode": 152,
+  "latestVersionName": "3.8.16",
+  "apkUrl": "https://aka.doubaocdn.com/s/lAPtpNKL37",
+  "sha256": "986e459b380d5e6b2dca7bb47b902d8bf292fc088aa855ec035135c3d302ef8b",
+  "releaseNotes": "· 有账单时，「充电地点」优先显示账单上的场站名（如云快充xx站），定位地址放在括号里做备注\n· 列表和详情的地点都按这个规则显示，不会再只显示服务区"
 }
