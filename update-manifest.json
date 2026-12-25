@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 161,
-  "latestVersionName": "3.8.25",
-  "apkUrl": "https://aka.doubaocdn.com/s/N8EWOdt9qJ",
-  "sha256": "f5a05799b497097aba1ba44aef015a0709f05270c9c06b5b0260cdf309f0d81b",
-  "releaseNotes": "1. 账单的开始时间改成取「充电开始时间」，不再认成退款时间\n2. 同一服务区连着充两次时不会再挂错，选项里会显示时长对比\n3. 同一张账单重复导入会提示，不会再挂第二遍"
+  "latestVersionCode": 162,
+  "latestVersionName": "3.8.26",
+  "apkUrl": "https://aka.doubaocdn.com/s/Q6LB9CZacV",
+  "sha256": "6dc1d882cbabe955d8951c089ba1109549e83b54e62494e8af96d38f86276632",
+  "releaseNotes": "1. 预约充电没开始时，不再显示一个假的预计充满时间；首页充电状态也缩短了\n2. 行程速度和最高时速改用车辆里程计算，定位不可靠时不再画错乱的地图和起终点\n3. 达成率分 CLTC 和动态两种，累计电费按已上传账单的实付金额统计"
 }
