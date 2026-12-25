@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 185,
-  "latestVersionName": "v3.9.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/CBQpaEaeye",
-  "sha256": "08e096ac9daf8a5adb22592fa5204dd98b8d50f9d638317953500eff05a8bbd8",
+  "latestVersionCode": 186,
+  "latestVersionName": "v3.9.10",
+  "apkUrl": "https://aka.doubaocdn.com/s/TTXfgcB47t",
+  "sha256": "aa9aa1c8035af39a4a8838f8b59fd0d0306456584b5a166b38f1136f430baa40",
   "releaseNotes": [
-    "充电页去掉了多余的充电功率卡和重复的预计完成时间",
-    "正在充电时，充电记录顶部会显示当前这一笔，点开可看实时曲线",
-    "行程与统计里的“预估电费”统一改成“电费”"
+    "修好方形小组件锁车状态显示成“已...”的问题，续航和电量数字间距更舒服",
+    "方形小组件底部的功率和锁车两个小标签改成居中排列，更整齐",
+    "我的页面后台采样的状态改成小标签样式，换行不会再多出一个圆点"
   ]
 }
