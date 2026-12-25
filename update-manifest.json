@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 155,
-  "latestVersionName": "3.8.19",
-  "apkUrl": "https://aka.doubaocdn.com/s/SXPfiBVVaP",
-  "sha256": "19751685790e961a177b4c73c9ce1a198d1e7c6ff0ed18fd86f7c15b82559d47",
-  "releaseNotes": "· 柱状图上，已核对过账单的那一柱，电量数字后面带 * 号\n· 图例里加了说明「* 已核对账单」"
+  "latestVersionCode": 156,
+  "latestVersionName": "3.8.20",
+  "apkUrl": "https://aka.doubaocdn.com/s/NbWqb57h7P",
+  "sha256": "a80f1a756914f3b94a71fcfe89403aa13a53c035f5adbd5fea6ecfb951ed4775",
+  "releaseNotes": "· 账单上的时间能认出来了：OCR 常把「：」认成全角、把日期和时间粘在一起（2026/10/0308：40），以前这行直接被跳过，现在都能读\n· 场站名的全角括号统一成半角，显示更整齐"
 }
