@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 156,
-  "latestVersionName": "3.8.20",
-  "apkUrl": "https://aka.doubaocdn.com/s/NbWqb57h7P",
-  "sha256": "a80f1a756914f3b94a71fcfe89403aa13a53c035f5adbd5fea6ecfb951ed4775",
-  "releaseNotes": "· 账单上的时间能认出来了：OCR 常把「：」认成全角、把日期和时间粘在一起（2026/10/0308：40），以前这行直接被跳过，现在都能读\n· 场站名的全角括号统一成半角，显示更整齐"
+  "latestVersionCode": 157,
+  "latestVersionName": "3.8.21",
+  "apkUrl": "https://aka.doubaocdn.com/s/YPsYKos2fy",
+  "sha256": "792147efea8ab2244e3876ab100cf9934be4922b4fc448cfc7b2b1e710302a08",
+  "releaseNotes": "1. 驻车照片会跟随车端最新照片，约2分钟内自动更新\n2. 车辆行驶时首页显示「行驶中」，车模带行驶动作\n3. 行程页会显示正在进行的这一程"
 }
