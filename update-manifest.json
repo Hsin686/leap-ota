@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 173,
-  "latestVersionName": "3.8.37",
-  "apkUrl": "https://aka.doubaocdn.com/s/vItUbBU2vX",
-  "sha256": "6a23e30cf044cfad91e33a01ff66f73217bcfbb988a14d96e8de1aa045c0e759",
-  "releaseNotes": "1. 行程起终点改用停车位置：起点是上次停车的地方，终点等车停稳后自动补全\n2. 车没实时上报位置时，轨迹图改成从起点到终点的驾车参考路线，不再乱画\n3. 行程卡片直接显示起终点地址"
+  "latestVersionCode": 174,
+  "latestVersionName": "3.8.38",
+  "apkUrl": "https://aka.doubaocdn.com/s/HSitw9R2o3",
+  "sha256": "c4d131ec115b7d7ddd68576a189b9de2a11c3e55f66852c614ff9d724fa4c2fa",
+  "releaseNotes": "1. 累计电费不再显示“实付多少笔”，改成下面的小字说明：含储值卡多少、另有哪部分是按电价估算的\n2. 行程卡片里的耗电、用时、电量、续航、总里程分开成行显示，不再挤在一行"
 }
