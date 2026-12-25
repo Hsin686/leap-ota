@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 153,
-  "latestVersionName": "3.8.17",
-  "apkUrl": "https://aka.doubaocdn.com/s/m2ISXx9775",
-  "sha256": "4eb2e917eff84771464a8d567cfe06199376ba897cdb67a56d502f8929e86b8c",
-  "releaseNotes": "· 账单挂错能撤了：详情页「已核对账单」旁点「撤销」，账单脱开、地点回到原来的定位名\n· 识别结果里每条候选都标出「时差 xx · 电量 ±xx%」，时间电量差太多的会标 ⚠差异大，并默认改成新建\n· 不会再默认把对不上的账单挂到别的充电记录上"
+  "latestVersionCode": 154,
+  "latestVersionName": "3.8.18",
+  "apkUrl": "https://aka.doubaocdn.com/s/zROaTNHCDT",
+  "sha256": "8a39deeca5f76fd081d670a3e823da5ea058c60eeebb48670b958802b15c5812",
+  "releaseNotes": "· 账单识别里加了「清空已上传的账单」，点一次可以把挂过的账单全部脱开重来\n· 清空会先弹确认，写明本机几条、官方几条；清掉后电量金额回到估算、地点回到定位名"
 }
