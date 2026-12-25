@@ -1,9 +1,7 @@
 {
-  "latestVersionCode": 160,
-  "latestVersionName": "3.8.24",
-  "apkUrl": "https://aka.doubaocdn.com/s/GfM26EVqgV",
-  "sha256": "36177e10df0f7c4c747785f36083861483ddeb46f99ee51d51c69a8b9dea4316",
-  "releaseNotes": "1. 账单识别：场站在截图里折成两行时，名字能完整拼回来（不再只剩半截）
-2. 充电记录里的地点改成整段显示，不再挤成两行窄条
-3. 分享长图里的地点也不再被截断"
+  "latestVersionCode": 161,
+  "latestVersionName": "3.8.25",
+  "apkUrl": "https://aka.doubaocdn.com/s/N8EWOdt9qJ",
+  "sha256": "f5a05799b497097aba1ba44aef015a0709f05270c9c06b5b0260cdf309f0d81b",
+  "releaseNotes": "1. 账单的开始时间改成取「充电开始时间」，不再认成退款时间\n2. 同一服务区连着充两次时不会再挂错，选项里会显示时长对比\n3. 同一张账单重复导入会提示，不会再挂第二遍"
 }
