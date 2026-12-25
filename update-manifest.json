@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 147,
-  "latestVersionName": "3.8.11",
-  "apkUrl": "https://aka.doubaocdn.com/s/KwJgml3NIn",
-  "sha256": "1c8662cb2f0df99852a1d65f22de653483e8da207bd40aa8ad26a24d9e22f134",
-  "releaseNotes": "v3.8.11\n\n· 账单带优惠券/会员价/储值卡时，按「电费+服务费−优惠」算实付，不再把优惠前的价当花费\n· 识别结果会标出已扣多少优惠\n· 检查更新更快拿到新版本，不用再等缓存"
+  "latestVersionCode": 148,
+  "latestVersionName": "3.8.12",
+  "apkUrl": "https://aka.doubaocdn.com/s/19IN2sXcEA",
+  "sha256": "5bcb3ebaa0565e23d83dd769be04731d1bb294c11f5b469d62d4361b8af1481b",
+  "releaseNotes": "· 充电账单能识别优惠：会员价、充电券、储值卡抵扣后按实付算\n· 账单详情里能看到原价和优惠了多少\n· 检查更新改为只读一份清单，发版更省事"
 }
