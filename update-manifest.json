@@ -1,7 +1,9 @@
 {
-  "latestVersionCode": 158,
-  "latestVersionName": "3.8.22",
-  "apkUrl": "https://aka.doubaocdn.com/s/nQyDof7w86",
-  "sha256": "2cdba542d3fd7786280fcf9239b0236ef44622b78b4ada783c035e673cb0bd99",
-  "releaseNotes": "1. 行驶中的车模动作改用官方 3D 包自带动画：车轮按车速转动、地面出现车道线\n2. 去掉上一版自己加的起伏和流光\n3. 重启 App 后不再误显示「已驻车」"
+  "latestVersionCode": 159,
+  "latestVersionName": "3.8.23",
+  "apkUrl": "https://aka.doubaocdn.com/s/vzDTuBiFiH",
+  "sha256": "571e415771d99740ed3020f99eb631bc2ee96dc070189b6749f39afb6315a4dd",
+  "releaseNotes": "1. 3D 车模补上官方动画：充电插枪、开尾门、车窗都能跟着车况动
+2. 车速显示在车模左上角
+3. 刚启动没算出车速时显示 --，不再假装 0 km/h"
 }
