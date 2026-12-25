@@ -1,10 +1,11 @@
 {
-  "latestVersionCode": 180,
-  "latestVersionName": "v3.9.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/9IJmQWJYJf",
-  "sha256": "fb773ce2efda0653ef50bd6da1c91e7ca841d262acea7e9888b803449e124e2d",
+  "latestVersionCode": 185,
+  "latestVersionName": "v3.9.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/CBQpaEaeye",
+  "sha256": "08e096ac9daf8a5adb22592fa5204dd98b8d50f9d638317953500eff05a8bbd8",
   "releaseNotes": [
-    "首页状态条不再被续航卡压住，锁车 / 充电 / 空调状态一行显示完整",
-    "去掉了下拉控制中心里的零跑控车磁贴，不再占手机开关面板位置"
+    "充电页去掉了多余的充电功率卡和重复的预计完成时间",
+    "正在充电时，充电记录顶部会显示当前这一笔，点开可看实时曲线",
+    "行程与统计里的“预估电费”统一改成“电费”"
   ]
 }
