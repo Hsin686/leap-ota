@@ -1,7 +1,11 @@
 {
-  "latestVersionCode": 174,
-  "latestVersionName": "3.8.38",
-  "apkUrl": "https://aka.doubaocdn.com/s/HSitw9R2o3",
-  "sha256": "c4d131ec115b7d7ddd68576a189b9de2a11c3e55f66852c614ff9d724fa4c2fa",
-  "releaseNotes": "1. 累计电费不再显示“实付多少笔”，改成下面的小字说明：含储值卡多少、另有哪部分是按电价估算的\n2. 行程卡片里的耗电、用时、电量、续航、总里程分开成行显示，不再挤在一行"
+  "latestVersionCode": 175,
+  "latestVersionName": "v3.8.39",
+  "apkUrl": "https://aka.doubaocdn.com/s/VJUT2OGZ2t",
+  "sha256": "4a44c71496af3d65801a882446459335b88f6312ddad8a30a43b45fd27eb8940",
+  "releaseNotes": [
+    "电价统一显示三位小数，慢充一律按充电页右上角电价计算",
+    "统计页小字去掉实付笔数，改为「账单实付 + 其余按电价估算」",
+    "行程卡片长信息分行显示，不再挤成一行"
+  ]
 }
