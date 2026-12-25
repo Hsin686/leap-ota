@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 175,
-  "latestVersionName": "v3.8.39",
-  "apkUrl": "https://aka.doubaocdn.com/s/VJUT2OGZ2t",
-  "sha256": "4a44c71496af3d65801a882446459335b88f6312ddad8a30a43b45fd27eb8940",
+  "latestVersionCode": 176,
+  "latestVersionName": "v3.9.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/XdpaIgVu4h",
+  "sha256": "9349ad15edb118a1ffea4cf7a66f86f2eb68b2ee91fdd4d3b6aeb81343b86e63",
   "releaseNotes": [
-    "电价统一显示三位小数，慢充一律按充电页右上角电价计算",
-    "统计页小字去掉实付笔数，改为「账单实付 + 其余按电价估算」",
-    "行程卡片长信息分行显示，不再挤成一行"
+    "四个页面全新界面，浅色和深空两套皮肤可切换",
+    "充电页预约状态、功率显示更清楚，签到进度恢复绿色",
+    "「我的」页改为账号与偏好中心，绿色按钮收敛"
   ]
 }
