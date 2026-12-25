@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 164,
-  "latestVersionName": "3.8.28",
-  "apkUrl": "https://aka.doubaocdn.com/s/F0ur9GYSSs",
-  "sha256": "8d6c8bbb69615d90c701cdbf6617d1f4daac17ee9cf61630b611aeb553395156",
-  "releaseNotes": "1. 「本次充电」的实时进度并进了充电功率卡，充电时的电压电流、电量、费用在一处看\n2. 点开充电记录左右滑动时，弹窗高度固定，不再忽大忽小\n3. 慢充统一按充电页右上角电价计费，不用每条单独设价，只有快充才需要改价"
+  "latestVersionCode": 165,
+  "latestVersionName": "3.8.29",
+  "apkUrl": "https://aka.doubaocdn.com/s/jNyklGE2eQ",
+  "sha256": "d98e8cbf1122815f1858974bd03f9d00f25cda3c3413f2850ff556617c771023",
+  "releaseNotes": "1. 充电页新增「本次充电目标」，可直接设充到多少，设了预约充电会一起同步到车端\n2. 健康充电、电池预热点一下立即变化，不用再等\n3. 预计完成时间改成按目标电量计算（如「预计充到 90%」）"
 }
