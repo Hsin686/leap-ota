@@ -1,11 +1,10 @@
 {
-  "latestVersionCode": 179,
-  "latestVersionName": "v3.9.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/p9CD3Uxny0",
-  "sha256": "05b5aee0349f5802b7c29a235258f47abf249caf1aade3f37108239194fa3a78",
+  "latestVersionCode": 180,
+  "latestVersionName": "v3.9.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/9IJmQWJYJf",
+  "sha256": "fb773ce2efda0653ef50bd6da1c91e7ca841d262acea7e9888b803449e124e2d",
   "releaseNotes": [
-    "深空下主按钮改成亮薄荷底、深色字，备车和开始充电不再像禁用",
-    "深空底部那块压暗层去掉了，常充地点、签到等最后一屏文字更清楚",
-    "浅色温度卡的湿度数字不再贴着右边"
+    "首页状态条不再被续航卡压住，锁车 / 充电 / 空调状态一行显示完整",
+    "去掉了下拉控制中心里的零跑控车磁贴，不再占手机开关面板位置"
   ]
 }
