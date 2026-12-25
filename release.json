@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 143,
-  "latestVersionName": "3.8.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/4SVBu84wIG",
-  "sha256": "49e85fe44493fcbf347940b3dfa701261800b143bb64511bc517fbe07fa6a6b0",
-  "releaseNotes": "v3.8.7\n\n· 修好「读取车况失败」「后台采样失败」\n· 官方接口收紧了设备标识格式，已适配\n· 升级后车况、采样会自动恢复"
+  "latestVersionCode": 144,
+  "latestVersionName": "3.8.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/oXfWy2uHBj",
+  "sha256": "3b7b625ecac2fa52b8a76ab753121444681029af835c9be745d9f83c9db04676",
+  "releaseNotes": "v3.8.8\n\n· 充电时直接显示几点充满，首页和桌面小组件同步\n· 行程顶部可切换「充后 / 累计」\n· 长按软件版本可查看最近的网络请求，方便排查问题"
 }
