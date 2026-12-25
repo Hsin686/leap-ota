@@ -1,9 +1,9 @@
 {
-  "latestVersionCode": 159,
-  "latestVersionName": "3.8.23",
-  "apkUrl": "https://aka.doubaocdn.com/s/vzDTuBiFiH",
-  "sha256": "571e415771d99740ed3020f99eb631bc2ee96dc070189b6749f39afb6315a4dd",
-  "releaseNotes": "1. 3D 车模补上官方动画：充电插枪、开尾门、车窗都能跟着车况动
-2. 车速显示在车模左上角
-3. 刚启动没算出车速时显示 --，不再假装 0 km/h"
+  "latestVersionCode": 160,
+  "latestVersionName": "3.8.24",
+  "apkUrl": "https://aka.doubaocdn.com/s/GfM26EVqgV",
+  "sha256": "36177e10df0f7c4c747785f36083861483ddeb46f99ee51d51c69a8b9dea4316",
+  "releaseNotes": "1. 账单识别：场站在截图里折成两行时，名字能完整拼回来（不再只剩半截）
+2. 充电记录里的地点改成整段显示，不再挤成两行窄条
+3. 分享长图里的地点也不再被截断"
 }
