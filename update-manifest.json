@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 171,
-  "latestVersionName": "3.8.35",
-  "apkUrl": "https://aka.doubaocdn.com/s/Eokm2qVDnc",
-  "sha256": "a2716004a494900e0e41901940fcd4082f1a89d60f81cbf29069ffd8f7ac2028",
-  "releaseNotes": "1. 充电统计可以自选开始和结束日期，还能一键切本月/本季度/本年/全部\n2. 统计下面直接列出这段时间每一次充电：电量、时长、功率、地点、花费\n3. 点任意一条能直接看当次详情；零点几度的碎片记录不再计入统计"
+  "latestVersionCode": 173,
+  "latestVersionName": "3.8.37",
+  "apkUrl": "https://aka.doubaocdn.com/s/vItUbBU2vX",
+  "sha256": "6a23e30cf044cfad91e33a01ff66f73217bcfbb988a14d96e8de1aa045c0e759",
+  "releaseNotes": "1. 行程起终点改用停车位置：起点是上次停车的地方，终点等车停稳后自动补全\n2. 车没实时上报位置时，轨迹图改成从起点到终点的驾车参考路线，不再乱画\n3. 行程卡片直接显示起终点地址"
 }
