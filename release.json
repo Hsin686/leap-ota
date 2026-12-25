@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 144,
-  "latestVersionName": "3.8.8",
-  "apkUrl": "https://aka.doubaocdn.com/s/oXfWy2uHBj",
-  "sha256": "3b7b625ecac2fa52b8a76ab753121444681029af835c9be745d9f83c9db04676",
-  "releaseNotes": "v3.8.8\n\n· 充电时直接显示几点充满，首页和桌面小组件同步\n· 行程顶部可切换「充后 / 累计」\n· 长按软件版本可查看最近的网络请求，方便排查问题"
+  "latestVersionCode": 145,
+  "latestVersionName": "3.8.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/0wIRmd0gTe",
+  "sha256": "8b75db0a3ecdadf10e66850c15d2cc1ba3815dc092d0ff55e9c3e63e005fdfe2",
+  "releaseNotes": "v3.8.9\n\n· 快充结束后可以把充电桩的账单截图导进来，自动填到那次充电记录\n· 充电费用和电量按账单实付显示，统计里能看到核对了几条\n· 认不准的可以手动改，也能直接粘贴账单文字导入"
 }
