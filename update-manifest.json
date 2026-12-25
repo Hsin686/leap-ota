@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 145,
-  "latestVersionName": "3.8.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/P2NTLoiuMF",
-  "sha256": "f30fe29c2da375b96833181c99fce59c5572784b67dd661497fc96bb3fe7f354",
-  "releaseNotes": "v3.8.9\n\n· 快充结束后可以把充电桩的账单截图导进来，自动填到那次充电记录\n· 充电费用和电量按账单实付显示，统计里能看到核对了几条\n· 认不准的可以手动改，也能直接粘贴账单文字导入"
+  "latestVersionCode": 146,
+  "latestVersionName": "3.8.10",
+  "apkUrl": "https://aka.doubaocdn.com/s/a6XuP5svqz",
+  "sha256": "c5f0f3f5a0a7ee589659e7dd38451a495b681d2e4eab9ee9f7e1a34b61df5ae8",
+  "releaseNotes": "v3.8.10\n\n· 账单能自动对上以前的充电记录，包括从官方同步过来的历史记录\n· 云快充、小鹏、国网、零跑官方这些账单都能认，金额和度数更准\n· 修了账单挂错记录、二次打开报错的问题"
 }
