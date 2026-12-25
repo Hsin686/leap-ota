@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 152,
-  "latestVersionName": "3.8.16",
-  "apkUrl": "https://aka.doubaocdn.com/s/lAPtpNKL37",
-  "sha256": "986e459b380d5e6b2dca7bb47b902d8bf292fc088aa855ec035135c3d302ef8b",
-  "releaseNotes": "· 有账单时，「充电地点」优先显示账单上的场站名（如云快充xx站），定位地址放在括号里做备注\n· 列表和详情的地点都按这个规则显示，不会再只显示服务区"
+  "latestVersionCode": 153,
+  "latestVersionName": "3.8.17",
+  "apkUrl": "https://aka.doubaocdn.com/s/m2ISXx9775",
+  "sha256": "4eb2e917eff84771464a8d567cfe06199376ba897cdb67a56d502f8929e86b8c",
+  "releaseNotes": "· 账单挂错能撤了：详情页「已核对账单」旁点「撤销」，账单脱开、地点回到原来的定位名\n· 识别结果里每条候选都标出「时差 xx · 电量 ±xx%」，时间电量差太多的会标 ⚠差异大，并默认改成新建\n· 不会再默认把对不上的账单挂到别的充电记录上"
 }
