@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 146,
-  "latestVersionName": "3.8.10",
-  "apkUrl": "https://aka.doubaocdn.com/s/a6XuP5svqz",
-  "sha256": "c5f0f3f5a0a7ee589659e7dd38451a495b681d2e4eab9ee9f7e1a34b61df5ae8",
-  "releaseNotes": "v3.8.10\n\n· 账单能自动对上以前的充电记录，包括从官方同步过来的历史记录\n· 云快充、小鹏、国网、零跑官方这些账单都能认，金额和度数更准\n· 修了账单挂错记录、二次打开报错的问题"
+  "latestVersionCode": 147,
+  "latestVersionName": "3.8.11",
+  "apkUrl": "https://aka.doubaocdn.com/s/KwJgml3NIn",
+  "sha256": "1c8662cb2f0df99852a1d65f22de653483e8da207bd40aa8ad26a24d9e22f134",
+  "releaseNotes": "v3.8.11\n\n· 账单带优惠券/会员价/储值卡时，按「电费+服务费−优惠」算实付，不再把优惠前的价当花费\n· 识别结果会标出已扣多少优惠\n· 检查更新更快拿到新版本，不用再等缓存"
 }
