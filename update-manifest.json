@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 166,
-  "latestVersionName": "3.8.30",
-  "apkUrl": "https://aka.doubaocdn.com/s/MOkvgpvWlC",
-  "sha256": "0efd5f2d5adfdd27521413eaa5fb4690ece429bb3a79b722ec0cd95cb70e4744",
-  "releaseNotes": "1. 充电账单里的储值卡抵扣会计入花费，那本来就是自己充的钱\n2. 已核对过的充电记录可以补录储值卡，不用重新扫账单\n3. 累计电费会标出其中含多少储值卡，并修正了优惠和储值卡混算的问题"
+  "latestVersionCode": 170,
+  "latestVersionName": "3.8.34",
+  "apkUrl": "https://aka.doubaocdn.com/s/kAQ1F0Cm8e",
+  "sha256": "62204f087f5da31f320f461bd08a0cb1784e0a2e941efd94cdf4d29471cf491a",
+  "releaseNotes": "1. 充电记录可以按 周 / 月 / 上月 / 季度 / 年 切换\n2. 改好了自动刷新时列表和柱状图乱跳的问题，滑到哪就留在哪\n3. 那些只有零点几度、明显不对的充电记录不再占柱子"
 }
