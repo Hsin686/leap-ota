@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 188,
-  "latestVersionName": "v3.10.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/ofrDlakXAP",
-  "sha256": "3e4b7dc16ac6065f2e72d616266e436598b81b212dafe3f4e4ceedc9b33c7f6c",
+  "latestVersionCode": 189,
+  "latestVersionName": "v3.11.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/tV7d4kqFMK",
+  "sha256": "dd1146070dcaeb041dfc5a283b7c47a56b017ac2c5671ab793ca31f1126c5d85",
   "releaseNotes": [
-    "去掉开屏动画直接进首页；充电电费按实际电价与账单合计，去掉多余的预估标注",
-    "新增未关车窗/尾门提醒与一键关闭、低温慢充预热建议、昨夜驻车掉电小结和控车生效记录",
-    "充电页新增本月用车账本（每公里电费与油车对比），车辆健康页可看实时门窗状态"
+    "长按车模可贴自己的车牌；空调页新增座椅、方向盘、除霜真实状态，风量支持1–9档",
+    "新增预约充电状态自检与未充电提醒、备车生效核对、省电脚法、充电日历和年度用车报告海报",
+    "修复预约备车开启座椅或方向盘加热偶发不执行的问题；支持精确电量与续航比例提示"
   ]
 }
