@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 148,
-  "latestVersionName": "3.8.12",
-  "apkUrl": "https://aka.doubaocdn.com/s/19IN2sXcEA",
-  "sha256": "5bcb3ebaa0565e23d83dd769be04731d1bb294c11f5b469d62d4361b8af1481b",
-  "releaseNotes": "· 充电账单能识别优惠：会员价、充电券、储值卡抵扣后按实付算\n· 账单详情里能看到原价和优惠了多少\n· 检查更新改为只读一份清单，发版更省事"
+  "latestVersionCode": 149,
+  "latestVersionName": "3.8.13",
+  "apkUrl": "https://aka.doubaocdn.com/s/KVU450WnEW",
+  "sha256": "7d29a831900714c4bc3943764daad67d91c82be955b1483ed29acde3bcc5076f",
+  "releaseNotes": "· 配置百度文字识别时，页面里直接给出获取 Key 的步骤和跳转按钮\n· 账单识别、粘贴导入、识别结果和记录详情的说明文字都改得更直白\n· 没配 Key 时也提示清楚：粘贴文字同样能导入"
 }
