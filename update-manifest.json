@@ -1,11 +1,11 @@
 {
   "latestVersionCode": 179,
   "latestVersionName": "v3.9.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/kWNXA9GAp0",
-  "sha256": "64b4d708c25ba5366b2555b368eb8a09b6f1c7e6cb5aeff88419c19cf04afcb7",
+  "apkUrl": "https://aka.doubaocdn.com/s/p9CD3Uxny0",
+  "sha256": "05b5aee0349f5802b7c29a235258f47abf249caf1aade3f37108239194fa3a78",
   "releaseNotes": [
     "深空下主按钮改成亮薄荷底、深色字，备车和开始充电不再像禁用",
-    "深空常充地点空态字和充电开关关闭态都更清楚了",
+    "深空底部那块压暗层去掉了，常充地点、签到等最后一屏文字更清楚",
     "浅色温度卡的湿度数字不再贴着右边"
   ]
 }
