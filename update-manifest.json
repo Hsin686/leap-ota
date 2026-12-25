@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 154,
-  "latestVersionName": "3.8.18",
-  "apkUrl": "https://aka.doubaocdn.com/s/zROaTNHCDT",
-  "sha256": "8a39deeca5f76fd081d670a3e823da5ea058c60eeebb48670b958802b15c5812",
-  "releaseNotes": "· 账单识别里加了「清空已上传的账单」，点一次可以把挂过的账单全部脱开重来\n· 清空会先弹确认，写明本机几条、官方几条；清掉后电量金额回到估算、地点回到定位名"
+  "latestVersionCode": 155,
+  "latestVersionName": "3.8.19",
+  "apkUrl": "https://aka.doubaocdn.com/s/SXPfiBVVaP",
+  "sha256": "19751685790e961a177b4c73c9ce1a198d1e7c6ff0ed18fd86f7c15b82559d47",
+  "releaseNotes": "· 柱状图上，已核对过账单的那一柱，电量数字后面带 * 号\n· 图例里加了说明「* 已核对账单」"
 }
