@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 170,
-  "latestVersionName": "3.8.34",
-  "apkUrl": "https://aka.doubaocdn.com/s/kAQ1F0Cm8e",
-  "sha256": "62204f087f5da31f320f461bd08a0cb1784e0a2e941efd94cdf4d29471cf491a",
-  "releaseNotes": "1. 充电记录可以按 周 / 月 / 上月 / 季度 / 年 切换\n2. 改好了自动刷新时列表和柱状图乱跳的问题，滑到哪就留在哪\n3. 那些只有零点几度、明显不对的充电记录不再占柱子"
+  "latestVersionCode": 171,
+  "latestVersionName": "3.8.35",
+  "apkUrl": "https://aka.doubaocdn.com/s/Eokm2qVDnc",
+  "sha256": "a2716004a494900e0e41901940fcd4082f1a89d60f81cbf29069ffd8f7ac2028",
+  "releaseNotes": "1. 充电统计可以自选开始和结束日期，还能一键切本月/本季度/本年/全部\n2. 统计下面直接列出这段时间每一次充电：电量、时长、功率、地点、花费\n3. 点任意一条能直接看当次详情；零点几度的碎片记录不再计入统计"
 }
