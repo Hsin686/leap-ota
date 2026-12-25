@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 151,
   "latestVersionName": "3.8.15",
-  "apkUrl": "https://aka.doubaocdn.com/s/BUSMoIvhna",
-  "sha256": "ed826d58041f98294b2736c9a036319782597efbdbff3b715960ce08df1fb3b0",
-  "releaseNotes": "· 充电账单不会再认错记录：时间或电量对不上就按新的一条记，不再硬挂到别的充电上\n· 能认出账单上的起止电量（如 24%→95%、52%-95%）\n· 识别结果页可展开「看识别原文」，识别偏了能直接看出是哪行读错"
+  "apkUrl": "https://aka.doubaocdn.com/s/TLlOHSCbaq",
+  "sha256": "f0990c1f0615e75d478498d048f9c5b1411cd3268849d5238b56f4c64732114e",
+  "releaseNotes": "· 充电账单不会再认错记录：时间或电量对不上就按新的一条记，不再硬挂到别的充电上\n· 能认出账单上的起止电量（如 24%→95%、52%-95%），没写日期的单可以自己补开始时间\n· 识别结果页可展开「看识别原文」，识别偏了能直接看出是哪行读错"
 }
