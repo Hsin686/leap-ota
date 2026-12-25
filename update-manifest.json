@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 178,
-  "latestVersionName": "v3.9.2",
-  "apkUrl": "https://aka.doubaocdn.com/s/pChoIemwpE",
-  "sha256": "1728be50d207f3c69ad4b9bcdac532e1e5627e1fca27d71f8dea1e24c04f03f1",
+  "latestVersionCode": 179,
+  "latestVersionName": "v3.9.3",
+  "apkUrl": "https://aka.doubaocdn.com/s/kWNXA9GAp0",
+  "sha256": "64b4d708c25ba5366b2555b368eb8a09b6f1c7e6cb5aeff88419c19cf04afcb7",
   "releaseNotes": [
-    "备车参数标签始终一行，副标题不再被裁",
-    "充电功率未插枪时显示「待机数据」",
-    "底栏不再透出内容，最后一个卡片完整可见"
+    "深空下主按钮改成亮薄荷底、深色字，备车和开始充电不再像禁用",
+    "深空常充地点空态字和充电开关关闭态都更清楚了",
+    "浅色温度卡的湿度数字不再贴着右边"
   ]
 }
