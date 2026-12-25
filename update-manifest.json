@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 186,
-  "latestVersionName": "v3.9.10",
-  "apkUrl": "https://aka.doubaocdn.com/s/TTXfgcB47t",
-  "sha256": "aa9aa1c8035af39a4a8838f8b59fd0d0306456584b5a166b38f1136f430baa40",
+  "latestVersionCode": 187,
+  "latestVersionName": "v3.9.11",
+  "apkUrl": "https://aka.doubaocdn.com/s/rXvuTh8FFD",
+  "sha256": "6c08c9e3e0a2d5ad43425aed67662b37f73fdb9460040362f86dc63e12c76d1b",
   "releaseNotes": [
-    "修好方形小组件锁车状态显示成“已...”的问题，续航和电量数字间距更舒服",
-    "方形小组件底部的功率和锁车两个小标签改成居中排列，更整齐",
-    "我的页面后台采样的状态改成小标签样式，换行不会再多出一个圆点"
+    "减少误报“登录过期”：遇到令牌临时失效会先自动续期再重试，地图等第三方接口报错不再弹出登录提示",
+    "后台采样更稳：遇到云端 403 拦截会先自动续期再试一次，报错原因显示更准确",
+    "修复安全细节：在应用内打开外部网页时，不再允许网页读取零跑登录令牌"
   ]
 }
