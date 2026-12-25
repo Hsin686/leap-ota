@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 157,
-  "latestVersionName": "3.8.21",
-  "apkUrl": "https://aka.doubaocdn.com/s/YPsYKos2fy",
-  "sha256": "792147efea8ab2244e3876ab100cf9934be4922b4fc448cfc7b2b1e710302a08",
-  "releaseNotes": "1. 驻车照片会跟随车端最新照片，约2分钟内自动更新\n2. 车辆行驶时首页显示「行驶中」，车模带行驶动作\n3. 行程页会显示正在进行的这一程"
+  "latestVersionCode": 158,
+  "latestVersionName": "3.8.22",
+  "apkUrl": "https://aka.doubaocdn.com/s/nQyDof7w86",
+  "sha256": "2cdba542d3fd7786280fcf9239b0236ef44622b78b4ada783c035e673cb0bd99",
+  "releaseNotes": "1. 行驶中的车模动作改用官方 3D 包自带动画：车轮按车速转动、地面出现车道线\n2. 去掉上一版自己加的起伏和流光\n3. 重启 App 后不再误显示「已驻车」"
 }
