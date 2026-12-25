@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 162,
-  "latestVersionName": "3.8.26",
-  "apkUrl": "https://aka.doubaocdn.com/s/4hLUqgb4RR",
-  "sha256": "d092a35358e71188be92b5325292e4c826a8775d851caadd4ddb39beed567c17",
-  "releaseNotes": "1. 预约充电没开始时，不再显示一个假的预计充满时间；首页充电状态也缩短了\n2. 行程速度和最高时速改用车辆里程计算，定位不可靠时不再画错乱的地图和起终点\n3. 达成率分 CLTC 和动态两种，累计电费按已上传账单的实付金额统计"
+  "latestVersionCode": 163,
+  "latestVersionName": "3.8.27",
+  "apkUrl": "https://aka.doubaocdn.com/s/tGVp6ChhYu",
+  "sha256": "4edace6f3a9cdcf74075d48383bff705ef186763c1de3165c50c514d0834457e",
+  "releaseNotes": "1. 充电页新增「充电功率」卡，电压电流温度和功率单独显示，放在常充地点上面\n2. 充电记录多了「上月」，点开记录能左右滑动看前后一次，开始和结束时间分行显示\n3. 行程回顾里每段行程的用时、均速、百公里分开显示，不再挤成一行"
 }
