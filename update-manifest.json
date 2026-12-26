@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 193,
-  "latestVersionName": "v3.11.4",
-  "apkUrl": "https://aka.doubaocdn.com/s/9ast9KJAQo",
-  "sha256": "8f2cbb12bd3d1dec86c76e08688ba0ec45b2743d3946405094bfd33adf3d955e",
+  "latestVersionCode": 194,
+  "latestVersionName": "v3.11.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/U8ARVqiMsY",
+  "sha256": "1119def7c9fc64b5f14002fd9e95eb2fceea8e6387c57322a4abd9f926bf0509",
   "releaseNotes": [
-    "年度出行报告新增主画像与补能人格标签，自动匹配你的用车风格",
-    "支持切换常态结构/单日极值画像视角，并显示画像命中依据"
+    "年度报告封面车模改为按车架号自动匹配你的车型和真实车漆颜色",
+    "新装或换车会自动拉取专属车图，修复部分情况封面无车的问题"
   ]
 }
