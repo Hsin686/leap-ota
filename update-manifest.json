@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 191,
-  "latestVersionName": "v3.11.2",
-  "apkUrl": "https://aka.doubaocdn.com/s/BF4wNmSJoV",
-  "sha256": "9b5ee0d6e23eac2d5aad529b5f13f32df4e9aaafb3038f8cd4e3524d23262b6b",
+  "latestVersionCode": 192,
+  "latestVersionName": "v3.11.3",
+  "apkUrl": "https://aka.doubaocdn.com/s/aQtUQbR3xw",
+  "sha256": "46649ac30061eec5e2407361a3abec076040ea2e2b77ccfb0583ffda9870808c",
   "releaseNotes": [
-    "新增行车与自动泊车信号记录，可在软件版本诊断页一键分析",
-    "行程车速和短行程电耗更准，省电脚法改用官方真实能耗与排名"
+    "年度出行报告全新升级为 4 页国风画册海报，支持左右翻看",
+    "支持一键保存全部 4 页到相册、单页分享，全部用真实里程和实付电费"
   ]
 }
