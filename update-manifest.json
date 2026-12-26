@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 204,
-  "latestVersionName": "v3.11.15",
-  "apkUrl": "https://aka.doubaocdn.com/s/ZZ4VXv4NDH",
-  "sha256": "7aeebe14be3f62ff1705b1ab2665fe115bfcb7372cc85c3e7d4b3122e6894b89",
+  "latestVersionCode": 205,
+  "latestVersionName": "v3.11.16",
+  "apkUrl": "https://aka.doubaocdn.com/s/RhZH6SGKg5",
+  "sha256": "a1aa1cf8683002126710e0ac302b4d1e67a308a1357aa08bb424e47ca38c42c1",
   "releaseNotes": [
-    "空调页改版：顶部只看车端真实状态，改动在底部统一发送",
-    "自动模式提示风量自动控制，座椅开关标明点按即生效并统一档位样式"
+    "空调页顶部返回栏固定吸顶，长滚动随时可返回",
+    "执行快捷场景后自动同步上方草稿，空调关闭时禁用关空调按钮"
   ]
 }
