@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 202,
-  "latestVersionName": "v3.11.13",
-  "apkUrl": "https://aka.doubaocdn.com/s/C556MJS8Mb",
-  "sha256": "00ed9e2bf564d0cca298bcf1e7a00efbb36fe037aee3ab2eb4769f920156849c",
+  "latestVersionCode": 203,
+  "latestVersionName": "v3.11.14",
+  "apkUrl": "https://aka.doubaocdn.com/s/7JrnISb9jK",
+  "sha256": "807226d9128c9db66b5c708c0e24da10d618dbeb50d3a98cbea690c964f47620",
   "releaseNotes": [
-    "点第三张卡直接展开门窗明细，首屏更短",
-    "刷新有进度反馈，已发送指令的核对按钮样式更醒目"
+    "顶部摘要随异常变化，如左前窗未关时不再写全车已锁闭",
+    "无回执的指令在核对前标明仅刷新车况，并已发送指令统一支持核对"
   ]
 }
