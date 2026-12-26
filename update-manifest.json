@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 192,
-  "latestVersionName": "v3.11.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/FUyQTHJyJv",
-  "sha256": "45f19874c2b6f7dc73ddebc624be837a46afa06b88a3e38e0b0a71010b37967a",
+  "latestVersionCode": 193,
+  "latestVersionName": "v3.11.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/9ast9KJAQo",
+  "sha256": "8f2cbb12bd3d1dec86c76e08688ba0ec45b2743d3946405094bfd33adf3d955e",
   "releaseNotes": [
-    "年度出行报告全新升级为 4 页国风画册海报，支持左右翻看",
-    "支持一键保存全部 4 页到相册、单页分享，全部用真实里程和实付电费"
+    "年度出行报告新增主画像与补能人格标签，自动匹配你的用车风格",
+    "支持切换常态结构/单日极值画像视角，并显示画像命中依据"
   ]
 }
