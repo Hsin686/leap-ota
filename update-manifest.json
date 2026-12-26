@@ -1,10 +1,11 @@
 {
-  "latestVersionCode": 200,
-  "latestVersionName": "v3.11.11",
-  "apkUrl": "https://aka.doubaocdn.com/s/ytLscaXSCd",
-  "sha256": "3b1de47af07395ab4204b1919d55e9c562c3c0336c9d94f9c8a345f8ad2cdb97",
+  "latestVersionCode": 201,
+  "latestVersionName": "v3.11.12",
+  "apkUrl": "https://aka.doubaocdn.com/s/OYn72nc9sv",
+  "sha256": "c63ce8b5f4530b2d1ddef6918375c28af98eb58ea5243e28539c3372d62965e2",
   "releaseNotes": [
-    "文字标签自动避开曲线本身，不再被续航虚线等穿过",
-    "续航框去掉淡色底纹，温度带文字加深并加白边更清楚"
+    "车辆健康改为结论优先摘要：正常一眼安心，异常置顶给一键处理",
+    "刷新移到顶部，门窗全关自动收起，电压电流等收进进阶折叠",
+    "续航比例改按当前电量折算说明，已发送指令支持手动核对"
   ]
 }
