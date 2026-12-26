@@ -6,5 +6,5 @@
   "releaseNotes": [
     "充电曲线加上功率(kW)、时间、电量SOC和温度刻度，读数更清楚",
     "点按或左右拖动曲线显示时刻浮窗，图例可点开续航曲线"
-  ],
-  "branch":"main"} fulfillment note?  }}
+  ]
+}
