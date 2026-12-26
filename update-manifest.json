@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 199,
-  "latestVersionName": "v3.11.10",
-  "apkUrl": "https://aka.doubaocdn.com/s/imZ4cAvMhG",
-  "sha256": "531c43268b7c798f5b043a72bd916db5221a612cfa02c5fc63c72005609a3dd1",
+  "latestVersionCode": 200,
+  "latestVersionName": "v3.11.11",
+  "apkUrl": "https://aka.doubaocdn.com/s/ytLscaXSCd",
+  "sha256": "3b1de47af07395ab4204b1919d55e9c562c3c0336c9d94f9c8a345f8ad2cdb97",
   "releaseNotes": [
-    "曲线上的温度、功率回落和续航数字标签自动错开，挨得再近也不叠字",
-    "续航曲线上下加紫色虚线边界，和温度色带更好区分"
+    "文字标签自动避开曲线本身，不再被续航虚线等穿过",
+    "续航框去掉淡色底纹，温度带文字加深并加白边更清楚"
   ]
 }
