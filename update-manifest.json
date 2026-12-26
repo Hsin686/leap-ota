@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 195,
-  "latestVersionName": "v3.11.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/nUXUWzvzOA",
-  "sha256": "885b7ad742ba818240ae5bac5138da83308c582a43a7c956f81863b42b47c427",
+  "latestVersionCode": 196,
+  "latestVersionName": "v3.11.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/tCj1DWVFxo",
+  "sha256": "65d4847a98b371e5eb24e5859d99c6f1d1c6adeee9eb5c85f32496be2c84cbcb",
   "releaseNotes": [
-    "年度画像更准了：远行和节假日统计口径统一，短途用车不再被误判成佛系",
-    "画像卡片新增当前生成方式说明，视角按钮加大更好点，补能标签切视角时保持不变"
-  ]
-}
+    "充电曲线加上功率(kW)、时间、电量SOC和温度刻度，读数更清楚",
+    "点按或左右拖动曲线显示时刻浮窗，图例可点开续航曲线"
+  ],
+  "branch":"main"} fulfillment note?  }}
