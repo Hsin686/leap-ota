@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 203,
-  "latestVersionName": "v3.11.14",
-  "apkUrl": "https://aka.doubaocdn.com/s/7JrnISb9jK",
-  "sha256": "807226d9128c9db66b5c708c0e24da10d618dbeb50d3a98cbea690c964f47620",
+  "latestVersionCode": 204,
+  "latestVersionName": "v3.11.15",
+  "apkUrl": "https://aka.doubaocdn.com/s/ZZ4VXv4NDH",
+  "sha256": "7aeebe14be3f62ff1705b1ab2665fe115bfcb7372cc85c3e7d4b3122e6894b89",
   "releaseNotes": [
-    "顶部摘要随异常变化，如左前窗未关时不再写全车已锁闭",
-    "无回执的指令在核对前标明仅刷新车况，并已发送指令统一支持核对"
+    "空调页改版：顶部只看车端真实状态，改动在底部统一发送",
+    "自动模式提示风量自动控制，座椅开关标明点按即生效并统一档位样式"
   ]
 }
