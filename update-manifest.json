@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 198,
-  "latestVersionName": "v3.11.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/srtlPIcLzH",
-  "sha256": "a0eec1f2bcfdcc56fd7fc4708001ae00319f16c9b6963dfb8a1af693ac3172c8",
+  "latestVersionCode": 199,
+  "latestVersionName": "v3.11.10",
+  "apkUrl": "https://aka.doubaocdn.com/s/imZ4cAvMhG",
+  "sha256": "531c43268b7c798f5b043a72bd916db5221a612cfa02c5fc63c72005609a3dd1",
   "releaseNotes": [
-    "温度放大区域加了浅色底带和名称标识，温度按钮改用同色系红色",
-    "精简曲线下方重复说明，续航开启时补上首尾里程标注"
+    "曲线上的温度、功率回落和续航数字标签自动错开，挨得再近也不叠字",
+    "续航曲线上下加紫色虚线边界，和温度色带更好区分"
   ]
 }
