@@ -1,11 +1,10 @@
 {
-  "latestVersionCode": 189,
-  "latestVersionName": "v3.11.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/tV7d4kqFMK",
-  "sha256": "dd1146070dcaeb041dfc5a283b7c47a56b017ac2c5671ab793ca31f1126c5d85",
+  "latestVersionCode": 190,
+  "latestVersionName": "v3.11.1",
+  "apkUrl": "https://aka.doubaocdn.com/s/7srhOmHmSD",
+  "sha256": "665c360225245355b15b9adff9c1c4c76738f604ac8d54e2a1d1cc0cb6963211",
   "releaseNotes": [
-    "长按车模可贴自己的车牌；空调页新增座椅、方向盘、除霜真实状态，风量支持1–9档",
-    "新增预约充电状态自检与未充电提醒、备车生效核对、省电脚法、充电日历和年度用车报告海报",
-    "修复预约备车开启座椅或方向盘加热偶发不执行的问题；支持精确电量与续航比例提示"
+    "行程起步识别更快，车速和最高时速按真实车速记录，短行程耗电更准",
+    "省电脚法改用官方真实耗电计算，新增官方能耗排名和近几周能耗走势"
   ]
 }
