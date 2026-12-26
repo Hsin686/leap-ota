@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 194,
-  "latestVersionName": "v3.11.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/U8ARVqiMsY",
-  "sha256": "1119def7c9fc64b5f14002fd9e95eb2fceea8e6387c57322a4abd9f926bf0509",
+  "latestVersionCode": 195,
+  "latestVersionName": "v3.11.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/nUXUWzvzOA",
+  "sha256": "885b7ad742ba818240ae5bac5138da83308c582a43a7c956f81863b42b47c427",
   "releaseNotes": [
-    "年度报告封面车模改为按车架号自动匹配你的车型和真实车漆颜色",
-    "新装或换车会自动拉取专属车图，修复部分情况封面无车的问题"
+    "年度画像更准了：远行和节假日统计口径统一，短途用车不再被误判成佛系",
+    "画像卡片新增当前生成方式说明，视角按钮加大更好点，补能标签切视角时保持不变"
   ]
 }
