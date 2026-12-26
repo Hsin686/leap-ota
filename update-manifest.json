@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 197,
-  "latestVersionName": "v3.11.8",
-  "apkUrl": "https://aka.doubaocdn.com/s/hfIv2hiV7g",
-  "sha256": "566bc2b2ae1205c47c2ab594b980513f15cad2e494825c6b797c3dda4d91f8c8",
+  "latestVersionCode": 198,
+  "latestVersionName": "v3.11.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/srtlPIcLzH",
+  "sha256": "a0eec1f2bcfdcc56fd7fc4708001ae00319f16c9b6963dfb8a1af693ac3172c8",
   "releaseNotes": [
-    "充电曲线显示完整时段，灰色斜线标出没采到数据的区间，不再误会电量对不上",
-    "温度曲线自动放大方便看波动，读数小窗移到曲线外不挡线，按钮更紧凑"
+    "温度放大区域加了浅色底带和名称标识，温度按钮改用同色系红色",
+    "精简曲线下方重复说明，续航开启时补上首尾里程标注"
   ]
 }
