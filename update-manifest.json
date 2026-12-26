@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 206,
-  "latestVersionName": "v3.11.17",
-  "apkUrl": "https://aka.doubaocdn.com/s/b1Nswc90Js",
-  "sha256": "6bd3eedab47627b3ffb0865a06c5c9ae87b4fe0f23c4459e263a567263e45e45",
+  "latestVersionCode": 207,
+  "latestVersionName": "v3.11.18",
+  "apkUrl": "https://aka.doubaocdn.com/s/WXNPdqA7bU",
+  "sha256": "f58c6ccd6650e466898b1eda16326f8e07f8d5c071dd518a4193e48818fc4d8f",
   "releaseNotes": [
-    "寻车页默认步行路线，步行、骑行、驾车可切换，地图完整露出车和路线",
-    "充电站与驻车照片默认收起按需展开，旧照片标注提醒，站名完整显示",
-    "新增车位楼层记录和位置分享，鸣笛寻车增加防误触确认"
+    "首页支持跟随系统自动切换深浅色，门窗提醒与天气详情更易读",
+    "行程页新增能耗趋势图、电费明细拆分与里程对账，核对数据更方便",
+    "充电页预约防误触升级：停用需二次确认、未保存修改会提醒；优化高电量提示与本月明细"
   ]
 }
