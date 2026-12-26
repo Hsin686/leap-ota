@@ -1,10 +1,11 @@
 {
-  "latestVersionCode": 205,
-  "latestVersionName": "v3.11.16",
-  "apkUrl": "https://aka.doubaocdn.com/s/RhZH6SGKg5",
-  "sha256": "a1aa1cf8683002126710e0ac302b4d1e67a308a1357aa08bb424e47ca38c42c1",
+  "latestVersionCode": 206,
+  "latestVersionName": "v3.11.17",
+  "apkUrl": "https://aka.doubaocdn.com/s/b1Nswc90Js",
+  "sha256": "6bd3eedab47627b3ffb0865a06c5c9ae87b4fe0f23c4459e263a567263e45e45",
   "releaseNotes": [
-    "空调页顶部返回栏固定吸顶，长滚动随时可返回",
-    "执行快捷场景后自动同步上方草稿，空调关闭时禁用关空调按钮"
+    "寻车页默认步行路线，步行、骑行、驾车可切换，地图完整露出车和路线",
+    "充电站与驻车照片默认收起按需展开，旧照片标注提醒，站名完整显示",
+    "新增车位楼层记录和位置分享，鸣笛寻车增加防误触确认"
   ]
 }
