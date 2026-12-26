@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 196,
-  "latestVersionName": "v3.11.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/tCj1DWVFxo",
-  "sha256": "65d4847a98b371e5eb24e5859d99c6f1d1c6adeee9eb5c85f32496be2c84cbcb",
+  "latestVersionCode": 197,
+  "latestVersionName": "v3.11.8",
+  "apkUrl": "https://aka.doubaocdn.com/s/hfIv2hiV7g",
+  "sha256": "566bc2b2ae1205c47c2ab594b980513f15cad2e494825c6b797c3dda4d91f8c8",
   "releaseNotes": [
-    "充电曲线加上功率(kW)、时间、电量SOC和温度刻度，读数更清楚",
-    "点按或左右拖动曲线显示时刻浮窗，图例可点开续航曲线"
+    "充电曲线显示完整时段，灰色斜线标出没采到数据的区间，不再误会电量对不上",
+    "温度曲线自动放大方便看波动，读数小窗移到曲线外不挡线，按钮更紧凑"
   ]
 }
