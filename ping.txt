@@ -1,0 +1,6 @@
+leap-band-phone distribution ping beacon
+
+This file intentionally carries no payload. The app requests it at most once
+per device per day (with a cache-busting query string); request hits are read
+back from the jsDelivr stats API to estimate how many devices actually launch
+the app. No device identifier is ever sent.
