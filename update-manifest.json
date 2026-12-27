@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 208,
-  "latestVersionName": "v3.11.19",
-  "apkUrl": "https://aka.doubaocdn.com/s/TtSfdhgF2B",
-  "sha256": "9969edb126e5049b2154f05faa537d74e5b318358732d5be8be0ed3b67aa08e0",
-  "releaseNotes": "v3.11.19\n\n· 行程页精简到一屏，新增「行程统计」详情页，用时中文显示、按天折叠并标出当天电费\n· 家充慢充显示为「香榭兰庭 · 家充」，不再错显成相邻小区；支持手动把慢充记录设为家充\n· 家充支持峰谷分时电价，慢充费用计算更准确\n· 里程柱状图日期对齐、能耗与省电脚法分区展示，充电费用精确到分\n· 修复从充电统计点开部分本机充电记录不显示的问题"
+  "latestVersionCode": 209,
+  "latestVersionName": "v3.11.20",
+  "apkUrl": "https://aka.doubaocdn.com/s/Q9gzXuqoud",
+  "sha256": "bcefb94324ea073b662bafe0ee25ead1f6ad74affef66397c11a5dfbbc1872fb",
+  "releaseNotes": "v3.11.20\n\n· 家充地址按真实停车位置识别，不再错显成相邻小区；新用户默认关闭峰谷分时电价，可按所在地区手动开启\n· 首页车模下移不再遮挡续航，恢复空调和车况入口；空调页首屏说明不再被底部按钮遮挡，温度显示统一一位小数\n· 充电详情标明缺曲线点区间与电量积分口径，电池健康度只采用完整有效的慢充估算，避免结果偏低误导\n· 修复行车自动落锁被误判为驻车掉电的问题，修复充电曲线图例与准星点选无响应的问题"
 }
