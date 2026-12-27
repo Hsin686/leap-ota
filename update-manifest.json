@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 210,
-  "latestVersionName": "v3.11.21",
-  "apkUrl": "https://aka.doubaocdn.com/s/1GdMbE673S",
-  "sha256": "85e79f256f6dd1ab5f6bfe913cd4d1cce0604a33773ffe16279b74a34ecf9a50",
-  "releaseNotes": "v3.11.21\n\n· 检查更新更快：约 1 秒就出结果，不再干等响应最慢的那个源\n· 界面与功能保持不变，内部整理了一轮，后续改动更稳"
+  "latestVersionCode": 211,
+  "latestVersionName": "v3.11.22",
+  "apkUrl": "https://aka.doubaocdn.com/s/xhVJhzMtYx",
+  "sha256": "887a0947a30d6618b7ba4a89ac8adff4580fadae80f1cb4c6bb3dfcd93efe5d4",
+  "releaseNotes": "v3.11.22\n\n· 新增「行程自动化」：每段行程结束后，App 会向手机发一条广播，Tasker、快捷指令这类自动化工具可以直接接上，用来记油电账、写日历、到家开灯\n· 可以指定只发给某个应用，也可以保留为全局广播；带「发送测试广播」，随时确认真能收到\n· 默认关闭，在「我的 → 行程自动化」里开启；只在本机发送，不联网也不上传任何数据"
 }
