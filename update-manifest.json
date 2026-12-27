@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 211,
-  "latestVersionName": "v3.11.22",
-  "apkUrl": "https://aka.doubaocdn.com/s/xhVJhzMtYx",
-  "sha256": "887a0947a30d6618b7ba4a89ac8adff4580fadae80f1cb4c6bb3dfcd93efe5d4",
-  "releaseNotes": "v3.11.22\n\n· 新增「行程自动化」：每段行程结束后，App 会向手机发一条广播，Tasker、快捷指令这类自动化工具可以直接接上，用来记油电账、写日历、到家开灯\n· 可以指定只发给某个应用，也可以保留为全局广播；带「发送测试广播」，随时确认真能收到\n· 默认关闭，在「我的 → 行程自动化」里开启；只在本机发送，不联网也不上传任何数据"
+  "latestVersionCode": 212,
+  "latestVersionName": "v3.11.23",
+  "apkUrl": "https://aka.doubaocdn.com/s/yYe5jGLvsP",
+  "sha256": "6bdddd7aa256c8ce441637a428b3b7ecc1ce9da8ebd460e3f74971fcda43af65",
+  "releaseNotes": "本次更新：\n1. 修复行程列表偶尔显示「[object Object]」的问题，地址暂时取不到时会显示「地址待补」并自动补全。\n2. 修复地点名截断错误，不再出现「苏省丰县实验初级中学」这类丢字，门牌号后面的地标名也会保留。\n3. 「我的」页面重新整理：顶部车辆卡片、按钮分出主次、按下有回弹，卡片间距更紧凑，深空模式一并适配。"
 }
