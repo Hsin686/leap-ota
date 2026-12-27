@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 209,
-  "latestVersionName": "v3.11.20",
-  "apkUrl": "https://aka.doubaocdn.com/s/Q9gzXuqoud",
-  "sha256": "bcefb94324ea073b662bafe0ee25ead1f6ad74affef66397c11a5dfbbc1872fb",
-  "releaseNotes": "v3.11.20\n\n· 家充地址按真实停车位置识别，不再错显成相邻小区；新用户默认关闭峰谷分时电价，可按所在地区手动开启\n· 首页车模下移不再遮挡续航，恢复空调和车况入口；空调页首屏说明不再被底部按钮遮挡，温度显示统一一位小数\n· 充电详情标明缺曲线点区间与电量积分口径，电池健康度只采用完整有效的慢充估算，避免结果偏低误导\n· 修复行车自动落锁被误判为驻车掉电的问题，修复充电曲线图例与准星点选无响应的问题"
+  "latestVersionCode": 210,
+  "latestVersionName": "v3.11.21",
+  "apkUrl": "https://aka.doubaocdn.com/s/1GdMbE673S",
+  "sha256": "85e79f256f6dd1ab5f6bfe913cd4d1cce0604a33773ffe16279b74a34ecf9a50",
+  "releaseNotes": "v3.11.21\n\n· 检查更新更快：约 1 秒就出结果，不再干等响应最慢的那个源\n· 界面与功能保持不变，内部整理了一轮，后续改动更稳"
 }
