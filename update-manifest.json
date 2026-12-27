@@ -1,11 +1,7 @@
 {
-  "latestVersionCode": 207,
-  "latestVersionName": "v3.11.18",
-  "apkUrl": "https://aka.doubaocdn.com/s/WXNPdqA7bU",
-  "sha256": "f58c6ccd6650e466898b1eda16326f8e07f8d5c071dd518a4193e48818fc4d8f",
-  "releaseNotes": [
-    "首页支持跟随系统自动切换深浅色，门窗提醒与天气详情更易读",
-    "行程页新增能耗趋势图、电费明细拆分与里程对账，核对数据更方便",
-    "充电页预约防误触升级：停用需二次确认、未保存修改会提醒；优化高电量提示与本月明细"
-  ]
+  "latestVersionCode": 208,
+  "latestVersionName": "v3.11.19",
+  "apkUrl": "https://aka.doubaocdn.com/s/TtSfdhgF2B",
+  "sha256": "9969edb126e5049b2154f05faa537d74e5b318358732d5be8be0ed3b67aa08e0",
+  "releaseNotes": "v3.11.19\n\n· 行程页精简到一屏，新增「行程统计」详情页，用时中文显示、按天折叠并标出当天电费\n· 家充慢充显示为「香榭兰庭 · 家充」，不再错显成相邻小区；支持手动把慢充记录设为家充\n· 家充支持峰谷分时电价，慢充费用计算更准确\n· 里程柱状图日期对齐、能耗与省电脚法分区展示，充电费用精确到分\n· 修复从充电统计点开部分本机充电记录不显示的问题"
 }
