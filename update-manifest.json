@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 215,
-  "latestVersionName": "v3.11.26",
-  "apkUrl": "https://aka.doubaocdn.com/s/QwHkzqnAVu",
-  "sha256": "df2713bd9fb15e750751e943511f8eadb0679ee21a5edb8095d9b177b0fcf573",
-  "releaseNotes": "本次更新\n- 我的页保养卡接入官方保养数据，直接显示官方剩余保养里程、天数和下次保养日期。\n- 点「管理」可查看官方保养详情（总里程、下次保养里程与时间、空调滤芯等部件剩余里程与保养日期），支持手动刷新。\n- 去掉写死的「首保 3000 km」提示，保留本机手动保养记录；新增记录默认参考官方周期，保养提醒也同步参考官方周期。"
+  "latestVersionCode": 216,
+  "latestVersionName": "v3.11.27",
+  "apkUrl": "https://aka.doubaocdn.com/s/q1PLsl3gIk",
+  "sha256": "8d35768d9b5983bc52d32697babd7e960fda3cdbe73e7e740d8b475f1634ecc3",
+  "releaseNotes": "本次更新\n- 修复抽奖显示假次数、点进去提示「活动太火爆了」的问题：平时没有官方抽奖入口时不显示次数，满 7 天签到后从官方奖励弹窗参与。\n- 抽奖打标与跳转规则与官方对齐，无抽奖次数时不再跳转。\n- 修复签到页约 3 秒自动关闭、错过满 7 天奖励弹窗的问题；改为官方签到日历页，奖励弹窗期间不会自动关闭。"
 }
