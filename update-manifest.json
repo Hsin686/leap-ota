@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 226,
-  "latestVersionName": "v3.11.37",
-  "apkUrl": "https://aka.doubaocdn.com/s/V5oLPZFFiM",
-  "sha256": "96b49655ffc2690b58e1bc4ca6f88a165022b4fcd2b52015ccafdee2cf947a85",
-  "releaseNotes": "本次更新\n- 优化启动与切车后的响应速度：缓存首屏后的车辆列表刷新改为后台异步，不再阻塞主线程；默认车辆未变化时界面不再卡顿，变化时仍自动重载到新车。\n- 优化桌面小组件刷新：去掉车况同步时重复的全量刷新，并把短时间内的多次刷新合并为一次，减少桌面小部件重复加载。"
+  "latestVersionCode": 227,
+  "latestVersionName": "v3.11.38",
+  "apkUrl": "https://aka.doubaocdn.com/s/Jk7xY67X5n",
+  "sha256": "ca4fd1325485098c1740e5fb0a8708b6a05d3f1bec66cd585b52d5adeae8c28f",
+  "releaseNotes": "本次更新\n- 优化年度出行报告首次打开的滚动体验：画册页按固定比例占位，打开后即可顺畅上下滚动，不再等海报生成完成。\n- 优化年报左右翻页流畅度：改为逐页生成轻量预览图，配合翻页吸附与页码同步，滑动更顺滑、不卡顿。\n- 年报高清原图改为保存或分享时按需生成，不再在打开时一次性阻塞界面。"
 }
